@@ -54,8 +54,8 @@ resposta à lentidão e à interface datada de ferramentas antigas da cena.
 ## Instalação
 
 ```bash
-git clone https://github.com/SidneyA96/ps2-toolkit.git
-cd ps2-toolkit
+git clone https://github.com/SidneyA96/ps2_toolkit.git
+cd ps2_toolkit
 pip install -r requirements.txt   # customtkinter (obrigatorio) + py7zr (opcional)
 python main.py
 ```
