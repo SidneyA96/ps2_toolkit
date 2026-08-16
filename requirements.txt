@@ -1,0 +1,15 @@
+# Interface grafica (tema escuro moderno sobre o tkinter padrao):
+customtkinter>=5.2
+
+# Pre-visualizacao de capas (busca de capa por nome/ID na aba Capas):
+Pillow>=10.0
+
+# Instale py7zr apenas se quiser extracao automatica do pacote .7z do OPL:
+py7zr>=0.20
+
+# --- Dependencia de BUILD, nao de execucao -------------------------------
+# So necessaria pra quem for gerar o .exe standalone pra distribuir o
+# programa (veja "Gerando o instalavel" no README.md). Quem so vai RODAR
+# o programa via "python main.py" nao precisa instalar isso; e quem baixa
+# o .exe ja pronto nao precisa instalar nada.
+pyinstaller>=6.0
